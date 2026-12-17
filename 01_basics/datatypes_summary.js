@@ -36,3 +36,37 @@ console.log(typeof(temperature));
 console.log(typeof(bigNumber));
 console.log(typeof(heros));
 console.log(typeof(id));
+
+
+// ++++++++++++++++++++++++++++++MEMORIES+++++++++++++++++++++++++++++++++
+
+// Stack Memory and Heap Memory
+
+// Stack memory is used in primitive datatypes
+// It gives a copy of the variable
+
+
+// Heap memory is used in non primitive datatypes
+// It gives the reference of the variable that means original value
+
+let myYoutubeName = "Baby Vriyu";
+
+let anotherName = myYoutubeName;
+anotherName = "Nira Makeovers";
+
+console.log(myYoutubeName);
+console.log(anotherName);
+
+let userOne = {
+    email : "user@google.com",
+    upi : "user@ybl",
+}
+
+let userTwo = userOne;
+
+userTwo.email = "disha@google.com";
+
+console.log(userOne.email);
+console.log(userTwo.email);
+
+
